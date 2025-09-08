@@ -1,0 +1,27 @@
+# Lokale .terraform mappen
+**/.terraform/*
+
+# .tfstate bestanden
+*.tfstate
+*.tfstate.*
+
+# Crash log bestanden
+crash.log
+crash.*.log
+
+# Sluit alle .tfvars bestanden uit, deze bevatten vaak gevoelige gegevens
+*.tfvars
+*.tfvars.json
+
+# Negeer override bestanden omdat deze meestal lokaal worden gebruikt om resources te overschrijven
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Voeg override bestanden toe die je wél in versiebeheer wil opnemen met een uitzondering
+# !example_override.tf
+
+# Negeer CLI configuratiebestanden
+.terraformrc
+terraform.rc
